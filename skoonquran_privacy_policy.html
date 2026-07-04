@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية | Privacy Policy — سكون Skoon</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap');
+
+    :root {
+      --primary: #c8922a;
+      --primary-light: #f0b429;
+      --accent: #2a9d8f;
+      --bg-dark: #0d0f14;
+      --bg-card: #141820;
+      --bg-card2: #1a1f2e;
+      --text: #e8e4d9;
+      --text-muted: #9a9080;
+      --border: rgba(200, 146, 42, 0.2);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text);
+      font-family: 'Cairo', 'Inter', sans-serif;
+      line-height: 1.9;
+      min-height: 100vh;
+    }
+
+    /* ── Language Toggle ── */
+    .lang-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 15, 20, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 6px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 600;
+      font-family: inherit;
+      transition: all 0.25s;
+      letter-spacing: 0.5px;
+    }
+
+    .lang-btn.active {
+      background: rgba(200, 146, 42, 0.15);
+      border-color: var(--primary);
+      color: var(--primary-light);
+    }
+
+    .lang-btn:hover:not(.active) {
+      border-color: var(--text-muted);
+      color: var(--text);
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, #0a0c10 0%, #111522 60%, #0f1a15 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 20px 44px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 0%, rgba(200, 146, 42, 0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 80% 80%, rgba(42, 157, 143, 0.08) 0%, transparent 60%);
+    }
+
+    .header-inner { position: relative; z-index: 1; }
+
+    .app-icon {
+      width: 88px;
+      height: 88px;
+      background: linear-gradient(135deg, #1c1f2b, #252a3a);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 32px rgba(200, 146, 42, 0.2);
+    }
+
+    header h1 {
+      font-size: clamp(1.7rem, 5vw, 2.6rem);
+      background: linear-gradient(135deg, var(--primary-light), var(--primary), #e07b20);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 6px;
+    }
+
+    header .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    header .company-name {
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-top: 6px;
+      display: block;
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(42, 157, 143, 0.15);
+      border: 1px solid rgba(42, 157, 143, 0.3);
+      color: var(--accent);
+      padding: 4px 16px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      margin-top: 12px;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 44px 20px 80px;
+    }
+
+    /* ── Meta bar ── */
+    .meta-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 22px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .meta-bar span strong { color: var(--primary-light); }
+
+    /* ── Section card ── */
+    .section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s;
+    }
+
+    .section:hover { border-color: rgba(200, 146, 42, 0.4); }
+
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 110px;
+      height: 110px;
+      background: radial-gradient(circle, rgba(200, 146, 42, 0.06) 0%, transparent 70%);
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary-light);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section p {
+      color: var(--text);
+      font-size: 0.96rem;
+      margin-bottom: 10px;
+    }
+
+    /* ── Permission grid ── */
+    .perm-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .perm-card {
+      background: var(--bg-card2);
+      border: 1px solid rgba(42, 157, 143, 0.2);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .perm-card .perm-icon {
+      font-size: 1.3rem;
+      margin-bottom: 7px;
+      display: block;
+    }
+
+    .perm-card h4 {
+      color: var(--accent);
+      font-size: 0.87rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .perm-card p {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* ── List ── */
+    ul.custom-list {
+      list-style: none;
+      padding: 0;
+      margin-top: 8px;
+    }
+
+    ul.custom-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      font-size: 0.93rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    ul.custom-list li:last-child { border-bottom: none; }
+
+    ul.custom-list li::before {
+      content: '✦';
+      color: var(--primary);
+      font-size: 0.68rem;
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    /* ── Contact link ── */
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary-light);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 20px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-top: 10px;
+      transition: all 0.3s;
+    }
+
+    .contact-link:hover {
+      background: rgba(200, 146, 42, 0.1);
+      border-color: var(--primary);
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer .footer-logo {
+      font-size: 1.05rem;
+      color: var(--primary);
+      display: block;
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    footer .footer-company {
+      color: var(--accent);
+      font-size: 0.85rem;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    /* ── LTR overrides for English ── */
+    html[dir="ltr"] body { font-family: 'Inter', 'Cairo', sans-serif; }
+    html[dir="ltr"] header h1 { font-family: 'Inter', sans-serif; }
+    html[dir="ltr"] .section::before { left: 0; right: auto; }
+    html[dir="ltr"] .lang-bar { justify-content: flex-start; }
+    html[dir="ltr"] ul.custom-list li { flex-direction: row; }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .section { padding: 20px 16px; }
+      .perm-grid { grid-template-columns: 1fr 1fr; }
+      .meta-bar { gap: 12px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Language Toggle -->
+  <div class="lang-bar">
+    <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">العربية</button>
+    <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ═══════════════ HEADER ═══════════════ -->
+  <header>
+    <div class="header-inner">
+      <div class="app-icon">📖</div>
+
+      <h1 id="hdr-title">سياسة الخصوصية</h1>
+      <p class="subtitle" id="hdr-sub">تطبيق القرآن الكريم — سكون</p>
+      <span class="company-name" id="hdr-company">وهج للأنظمة الذكية</span>
+      <span class="badge" id="hdr-date">آخر تحديث: يوليو 2025</span>
+    </div>
+  </header>
+
+  <!-- ═══════════════ CONTENT ═══════════════ -->
+  <div class="container">
+
+    <!-- Meta bar -->
+    <div class="meta-bar">
+      <span>🏢 <span id="meta-dev-label">المطوّر</span>: <strong>وهج للأنظمة الذكية | Wahaj Smart Systems</strong></span>
+      <span>📅 <span id="meta-date-label">تاريخ النفاذ</span>: <strong>1 July 2025</strong></span>
+      <span>📱 <strong>Android / iOS</strong></span>
+    </div>
+
+    <!-- ── Introduction ── -->
+    <div class="section">
+      <h2 id="s1-title">🛡️ مقدمة</h2>
+      <p id="s1-p1">
+        نرحب بكم في تطبيق <strong>القرآن الكريم - سكون</strong>، المطوَّر والمبرمَج من قِبَل شركة <strong>وهج للأنظمة الذكية</strong>. نحن نحترم خصوصيتكم ونلتزم بحمايتها.
+      </p>
+      <p id="s1-p2">
+        يهدف التطبيق إلى تيسير قراءة القرآن الكريم وسماعه، وعرض أوقات الصلاة، واتجاه القبلة، والأذكار والأحاديث. خصوصيتكم أمانة في أعناقنا.
+      </p>
+    </div>
+
+    <!-- ── Data Collected ── -->
+    <div class="section">
+      <h2 id="s2-title">📊 البيانات التي نجمعها</h2>
+      <p id="s2-p1">نحن <strong>لا نجمع</strong> أي بيانات شخصية تُعرّفكم كأفراد. التطبيق يعمل دون الحاجة لإنشاء حساب أو تسجيل.</p>
+      <ul class="custom-list" id="s2-list">
+        <li>لا نجمع الأسماء أو عناوين البريد الإلكتروني أو أرقام الهواتف</li>
+        <li>لا نشارك بياناتكم مع أي أطراف ثالثة لأغراض تجارية</li>
+        <li>لا نبيع أي معلومات خاصة بكم</li>
+        <li>جميع الإعدادات تُحفظ محلياً على جهازكم فقط</li>
+      </ul>
+    </div>
+
+    <!-- ── Permissions ── -->
+    <div class="section">
+      <h2 id="s3-title">🔐 الأذونات المستخدمة</h2>
+      <p id="s3-p1">يطلب التطبيق بعض الأذونات الضرورية لتوفير وظائفه الأساسية:</p>
+      <div class="perm-grid">
+        <div class="perm-card">
+          <span class="perm-icon">📍</span>
+          <h4 id="p1-title">الموقع الجغرافي</h4>
+          <p id="p1-desc">لتحديد اتجاه القبلة وحساب أوقات الصلاة الدقيقة</p>
+        </div>
+        <div class="perm-card">
+          <span class="perm-icon">🔔</span>
+          <h4 id="p2-title">الإشعارات</h4>
+          <p id="p2-desc">لإرسال تذكيرات بأوقات الصلاة والأذكار اليومية</p>
+        </div>
+        <div class="perm-card">
+          <span class="perm-icon">💾</span>
+          <h4 id="p3-title">التخزين</h4>
+          <p id="p3-desc">لحفظ ملفات التلاوات الصوتية محلياً على الجهاز</p>
+        </div>
+        <div class="perm-card">
+          <span class="perm-icon">🌐</span>
+          <h4 id="p4-title">الإنترنت</h4>
+          <p id="p4-desc">لتحميل الترجمات والتفاسير وملفات التلاوة عند الطلب</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Location ── -->
+    <div class="section">
+      <h2 id="s4-title">📍 بيانات الموقع الجغرافي</h2>
+      <p id="s4-p1">يستخدم التطبيق بيانات الموقع <strong>فقط على جهازكم</strong> لحساب:</p>
+      <ul class="custom-list" id="s4-list">
+        <li>أوقات الصلاة الخمس بدقة</li>
+        <li>اتجاه القبلة نحو مكة المكرمة</li>
+      </ul>
+      <p id="s4-p2" style="margin-top:12px; color: var(--text-muted); font-size:0.88rem;">
+        ⚠️ لا يتم إرسال بيانات موقعكم إلى أي خادم خارجي أو تخزينها لدينا.
+      </p>
+    </div>
+
+    <!-- ── Third Party ── -->
+    <div class="section">
+      <h2 id="s5-title">🔗 الخدمات الخارجية</h2>
+      <p id="s5-p1">قد يستخدم التطبيق بعض الخدمات الخارجية المحدودة:</p>
+      <ul class="custom-list" id="s5-list">
+        <li><strong id="s5-l1a">خوادم التلاوة الصوتية:</strong> <span id="s5-l1b">لتحميل ملفات القراءات من مصادر إسلامية موثوقة</span></li>
+        <li><strong id="s5-l2a">مزود الإنترنت:</strong> <span id="s5-l2b">معلومات الشبكة المعتادة أثناء التحميل فقط</span></li>
+      </ul>
+      <p id="s5-p2" style="margin-top:10px; color: var(--text-muted); font-size:0.88rem;">
+        لا نستخدم أي أدوات تحليل بيانات (Analytics) أو إعلانات داخل التطبيق.
+      </p>
+    </div>
+
+    <!-- ── Security ── -->
+    <div class="section">
+      <h2 id="s6-title">🔒 أمان البيانات</h2>
+      <ul class="custom-list" id="s6-list">
+        <li>جميع البيانات المحلية مشفرة باستخدام معايير المنصة</li>
+        <li>لا يتم نقل أي بيانات حساسة عبر الشبكة</li>
+        <li>التطبيق لا يحتفظ بسجلات استخدامكم أو تاريخ تصفحكم</li>
+      </ul>
+    </div>
+
+    <!-- ── User Rights ── -->
+    <div class="section">
+      <h2 id="s7-title">⚖️ حقوقكم</h2>
+      <ul class="custom-list" id="s7-list">
+        <li>يمكنكم إلغاء إذن الموقع في أي وقت من إعدادات الجهاز</li>
+        <li>يمكنكم إيقاف الإشعارات من إعدادات التطبيق أو الجهاز</li>
+        <li>يمكنكم حذف التطبيق في أي وقت وسيُمسح كل شيء محلياً</li>
+      </ul>
+    </div>
+
+    <!-- ── Children ── -->
+    <div class="section">
+      <h2 id="s8-title">👶 خصوصية الأطفال</h2>
+      <p id="s8-p1">
+        تطبيق القرآن الكريم - سكون مناسب لجميع الأعمار ولا يجمع أي بيانات خاصة بالأطفال. نشجع أولياء الأمور على الإشراف على استخدام أطفالهم.
+      </p>
+    </div>
+
+    <!-- ── Updates ── -->
+    <div class="section">
+      <h2 id="s9-title">🔄 تحديثات السياسة</h2>
+      <p id="s9-p1">
+        قد نُحدّث سياسة الخصوصية هذه بشكل دوري. سيتم إعلامكم بأي تغييرات جوهرية عبر إشعار داخل التطبيق.
+      </p>
+    </div>
+
+    <!-- ── Contact ── -->
+    <div class="section">
+      <h2 id="s10-title">✉️ تواصلوا معنا</h2>
+      <p id="s10-p1">إذا كان لديكم أي استفسار حول سياسة الخصوصية، يسعدنا التواصل معكم:</p>
+      <p style="color: var(--text-muted); font-size:0.9rem; margin-top:8px; margin-bottom:4px;">
+        🏢 <strong style="color:var(--primary-light)">وهج للأنظمة الذكية | Wahaj Smart Systems</strong>
+      </p>
+      <a class="contact-link" href="mailto:support@skoon.app">
+        📧 support@skoon.app
+      </a>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer>
+    <span class="footer-logo" id="footer-app">القرآن الكريم — سكون | Al-Quran Al-Kareem — Skoon</span>
+    <span class="footer-company">وهج للأنظمة الذكية | Wahaj Smart Systems</span>
+    <span id="footer-copy">جميع الحقوق محفوظة © 2025 · سياسة الخصوصية</span>
+  </footer>
+
+  <!-- ═══════════════ SCRIPT ═══════════════ -->
+  <script>
+    const translations = {
+      ar: {
+        "hdr-title": "سياسة الخصوصية",
+        "hdr-sub": "تطبيق القرآن الكريم — سكون",
+        "hdr-company": "وهج للأنظمة الذكية",
+        "hdr-date": "آخر تحديث: يوليو 2025",
+        "meta-dev-label": "المطوّر",
+        "meta-date-label": "تاريخ النفاذ",
+        "s1-title": "🛡️ مقدمة",
+        "s1-p1": 'نرحب بكم في تطبيق <strong>القرآن الكريم - سكون</strong>، المطوَّر والمبرمَج من قِبَل شركة <strong>وهج للأنظمة الذكية</strong>. نحن نحترم خصوصيتكم ونلتزم بحمايتها.',
+        "s1-p2": "يهدف التطبيق إلى تيسير قراءة القرآن الكريم وسماعه، وعرض أوقات الصلاة، واتجاه القبلة، والأذكار والأحاديث. خصوصيتكم أمانة في أعناقنا.",
+        "s2-title": "📊 البيانات التي نجمعها",
+        "s2-p1": 'نحن <strong>لا نجمع</strong> أي بيانات شخصية تُعرّفكم كأفراد. التطبيق يعمل دون الحاجة لإنشاء حساب أو تسجيل.',
+        "s2-list": ["لا نجمع الأسماء أو عناوين البريد الإلكتروني أو أرقام الهواتف", "لا نشارك بياناتكم مع أي أطراف ثالثة لأغراض تجارية", "لا نبيع أي معلومات خاصة بكم", "جميع الإعدادات تُحفظ محلياً على جهازكم فقط"],
+        "s3-title": "🔐 الأذونات المستخدمة",
+        "s3-p1": "يطلب التطبيق بعض الأذونات الضرورية لتوفير وظائفه الأساسية:",
+        "p1-title": "الموقع الجغرافي", "p1-desc": "لتحديد اتجاه القبلة وحساب أوقات الصلاة الدقيقة",
+        "p2-title": "الإشعارات", "p2-desc": "لإرسال تذكيرات بأوقات الصلاة والأذكار اليومية",
+        "p3-title": "التخزين", "p3-desc": "لحفظ ملفات التلاوات الصوتية محلياً على الجهاز",
+        "p4-title": "الإنترنت", "p4-desc": "لتحميل الترجمات والتفاسير وملفات التلاوة عند الطلب",
+        "s4-title": "📍 بيانات الموقع الجغرافي",
+        "s4-p1": 'يستخدم التطبيق بيانات الموقع <strong>فقط على جهازكم</strong> لحساب:',
+        "s4-list": ["أوقات الصلاة الخمس بدقة", "اتجاه القبلة نحو مكة المكرمة"],
+        "s4-p2": "⚠️ لا يتم إرسال بيانات موقعكم إلى أي خادم خارجي أو تخزينها لدينا.",
+        "s5-title": "🔗 الخدمات الخارجية",
+        "s5-p1": "قد يستخدم التطبيق بعض الخدمات الخارجية المحدودة:",
+        "s5-l1a": "خوادم التلاوة الصوتية:", "s5-l1b": "لتحميل ملفات القراءات من مصادر إسلامية موثوقة",
+        "s5-l2a": "مزود الإنترنت:", "s5-l2b": "معلومات الشبكة المعتادة أثناء التحميل فقط",
+        "s5-p2": "لا نستخدم أي أدوات تحليل بيانات (Analytics) أو إعلانات داخل التطبيق.",
+        "s6-title": "🔒 أمان البيانات",
+        "s6-list": ["جميع البيانات المحلية مشفرة باستخدام معايير المنصة", "لا يتم نقل أي بيانات حساسة عبر الشبكة", "التطبيق لا يحتفظ بسجلات استخدامكم أو تاريخ تصفحكم"],
+        "s7-title": "⚖️ حقوقكم",
+        "s7-list": ["يمكنكم إلغاء إذن الموقع في أي وقت من إعدادات الجهاز", "يمكنكم إيقاف الإشعارات من إعدادات التطبيق أو الجهاز", "يمكنكم حذف التطبيق في أي وقت وسيُمسح كل شيء محلياً"],
+        "s8-title": "👶 خصوصية الأطفال",
+        "s8-p1": "تطبيق القرآن الكريم - سكون مناسب لجميع الأعمار ولا يجمع أي بيانات خاصة بالأطفال. نشجع أولياء الأمور على الإشراف على استخدام أطفالهم.",
+        "s9-title": "🔄 تحديثات السياسة",
+        "s9-p1": "قد نُحدّث سياسة الخصوصية هذه بشكل دوري. سيتم إعلامكم بأي تغييرات جوهرية عبر إشعار داخل التطبيق.",
+        "s10-title": "✉️ تواصلوا معنا",
+        "s10-p1": "إذا كان لديكم أي استفسار حول سياسة الخصوصية، يسعدنا التواصل معكم:",
+        "footer-app": "القرآن الكريم — سكون",
+        "footer-copy": "جميع الحقوق محفوظة © 2025 · سياسة الخصوصية"
+      },
+      en: {
+        "hdr-title": "Privacy Policy",
+        "hdr-sub": "Al-Quran Al-Kareem — Skoon App",
+        "hdr-company": "Wahaj Smart Systems",
+        "hdr-date": "Last updated: July 2025",
+        "meta-dev-label": "Developer",
+        "meta-date-label": "Effective Date",
+        "s1-title": "🛡️ Introduction",
+        "s1-p1": 'Welcome to <strong>Al-Quran Al-Kareem – Skoon</strong>, developed and programmed by <strong>Wahaj Smart Systems</strong>. We respect your privacy and are committed to protecting it.',
+        "s1-p2": "The app aims to facilitate reading and listening to the Holy Quran, displaying prayer times, Qibla direction, and daily Dhikr & Hadith. Your privacy is a trust we take seriously.",
+        "s2-title": "📊 Data We Collect",
+        "s2-p1": 'We <strong>do not collect</strong> any personal data that identifies you as an individual. The app works fully without requiring account creation or registration.',
+        "s2-list": ["We do not collect names, email addresses, or phone numbers", "We do not share your data with third parties for commercial purposes", "We do not sell any of your personal information", "All settings and preferences are stored locally on your device only"],
+        "s3-title": "🔐 Permissions Used",
+        "s3-p1": "The app requests some permissions necessary to provide its core features:",
+        "p1-title": "Location", "p1-desc": "To determine Qibla direction and calculate accurate prayer times based on your location",
+        "p2-title": "Notifications", "p2-desc": "To send reminders for prayer times and daily Dhikr according to your preferences",
+        "p3-title": "Storage", "p3-desc": "To save audio recitation files and app data locally on your device",
+        "p4-title": "Internet", "p4-desc": "To download translations, tafsirs, and recitation files on demand",
+        "s4-title": "📍 Location Data",
+        "s4-p1": 'The app uses location data <strong>only on your device</strong> to calculate:',
+        "s4-list": ["The five daily prayer times accurately", "The Qibla direction towards Makkah Al-Mukarramah"],
+        "s4-p2": "⚠️ Your location data is never sent to any external server or stored by us.",
+        "s5-title": "🔗 Third-Party Services",
+        "s5-p1": "The app may use some limited external services:",
+        "s5-l1a": "Recitation Servers:", "s5-l1b": "To download Quran recitation files from trusted Islamic sources",
+        "s5-l2a": "Internet Provider:", "s5-l2b": "Standard network information during downloads only",
+        "s5-p2": "We do not use any analytics tools or display ads inside the app.",
+        "s6-title": "🔒 Data Security",
+        "s6-list": ["All local data is encrypted using platform-standard methods", "No sensitive data is transmitted over the network", "The app does not retain usage logs or browsing history"],
+        "s7-title": "⚖️ Your Rights",
+        "s7-list": ["You can revoke location permission at any time from device settings", "You can disable notifications from the app or device settings", "You can delete the app at any time and all data will be erased locally"],
+        "s8-title": "👶 Children's Privacy",
+        "s8-p1": "Al-Quran Al-Kareem – Skoon is suitable for all ages and does not collect any data specific to children. We encourage parents to supervise their children's usage.",
+        "s9-title": "🔄 Policy Updates",
+        "s9-p1": "We may update this Privacy Policy periodically. You will be notified of any significant changes via an in-app notification.",
+        "s10-title": "✉️ Contact Us",
+        "s10-p1": "If you have any questions about this Privacy Policy, we are happy to hear from you:",
+        "footer-app": "Al-Quran Al-Kareem — Skoon",
+        "footer-copy": "All rights reserved © 2025 · Privacy Policy"
+      }
+    };
+
+    function setLang(lang) {
+      const root = document.getElementById('html-root');
+      const t = translations[lang];
+
+      root.setAttribute('lang', lang);
+      root.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+      document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+
+      // Update simple text/html elements
+      const simpleIds = ['hdr-title','hdr-sub','hdr-company','hdr-date','meta-dev-label','meta-date-label',
+        's1-p2','s2-p1','s3-p1','s4-p2','s5-p1','s5-p2','s6-title',
+        's7-title','s8-p1','s9-p1','s10-p1',
+        'p1-title','p1-desc','p2-title','p2-desc','p3-title','p3-desc','p4-title','p4-desc',
+        's5-l1a','s5-l1b','s5-l2a','s5-l2b',
+        'footer-app','footer-copy',
+        's1-title','s2-title','s3-title','s4-title','s5-title','s7-title','s8-title','s9-title','s10-title',
+        's4-p1','s1-p1','s4-p1'];
+
+      simpleIds.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && t[id] !== undefined) el.innerHTML = t[id];
+      });
+
+      // Update lists
+      ['s2-list','s4-list','s6-list','s7-list'].forEach(listId => {
+        const ul = document.getElementById(listId);
+        if (ul && t[listId]) {
+          ul.innerHTML = t[listId].map(item => `<li>${item}</li>`).join('');
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
