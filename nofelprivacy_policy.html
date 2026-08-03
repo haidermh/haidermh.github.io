@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سياسة الخصوصية - تطبيق نوافل (Nawafil)</title>
+    <style>
+        :root {
+            --primary-color: #0d5c46;
+            --accent-color: #c5a059;
+            --bg-color: #f8faf9;
+            --card-bg: #ffffff;
+            --text-color: #2c3e50;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: var(--primary-color);
+            margin: 0 0 10px 0;
+            font-size: 2.2rem;
+        }
+
+        .header p {
+            color: #7f8c8d;
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e8f5e9;
+            color: var(--primary-color);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            margin-top: 15px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-right: 4px solid var(--accent-color);
+            padding-right: 12px;
+        }
+
+        p, li {
+            font-size: 1.05rem;
+            color: #34495e;
+        }
+
+        ul {
+            padding-right: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight-box {
+            background-color: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+        }
+
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: #95a5a6;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: right;
+        }
+
+        th {
+            background-color: #f1f5f9;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>سياسة الخصوصية لتطبيق "نوافل"</h1>
+        <p>تاريخ البدء: 3 أغسطس 2026 | المعرّف الرسمي: <code>iq.nawafil.app</code></p>
+        <div class="badge">تطبيق آمن 100% - حفظ محلي حصراً (Offline First)</div>
+    </div>
+
+    <div class="highlight-box">
+        <h3>ملخص حماية الخصوصية</h3>
+        <p>نحن نحترم خصوصيتك احتراماً مطلقاً. تطبيق <strong>"نوافل" (Nawafil)</strong> مصمم ليعمل بالكامل على جهازك دون إرسال أو مشاركة أية بيانات شخصية، أو سجلات عبادية، أو معلومات موقع مع أي خوادم خارجية أو طرف ثالث. كافة معلوماتك محمية ومحفوظة محلياً على هاتفك فقط.</p>
+    </div>
+
+    <h2>1. البيانات والتخزين المحلي (Local Data Storage)</h2>
+    <p>جميع البيانات التي تعتمد عليها ميزات التطبيق تُحفظ وتُعالج محلياً داخل ذاكرة هاتفك باستخدام قواعد البيانات المشفرة (Drift SQLite) وتفضيلات النظام (SharedPreferences):</p>
+    <ul>
+        <li><strong>سجلات النوافل والقضاء:</strong> تُحفظ إنجازاتك اليومية وسلسلة المواظبة محلياً فقط.</li>
+        <li><strong>قائمة قنوت الـ 40 مؤمناً:</strong> أسماء المؤمنين والمؤمنات التي تضيفها تبقى مخزنة على هاتفك الشخصي فقط.</li>
+        <li><strong>التفضيلات والإعدادات:</strong> خيارات الثيم، اللغة، وطريقة حساب الصلوات تُحفظ محلياً.</li>
+    </ul>
+
+    <h2>2. الصلاحيات واستخدام حساسات الجهاز (Device Permissions)</h2>
+    <p>يطلب التطبيق بعض الصلاحيات الأساسية لتشغيل الميزات العبادية، وتُعالج جميعها محلياً دون نقل أية معلومات لخوادم خارجية:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>الصلاحية (Permission)</th>
+                <th>الهدف والغرض الفعلي داخل التطبيق</th>
+                <th>هل تُشارك خارجيين؟</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>ACCESS_FINE_LOCATION</code><br><code>ACCESS_COARSE_LOCATION</code></td>
+                <td>حساب مواقيت الصلوات والنوافل الفلكية وتحديد اتجاه القبلة بدقة بحسب موقعك الحالي.</td>
+                <td>❌ لا تُشارك إطلاقاً (معالجة محلية)</td>
+            </tr>
+            <tr>
+                <td><code>sensors_plus</code> (حساس القرب)</td>
+                <td>استشعار موضع السجود حركياً أثناء الصلاة لمنع السهو في الركعات والسجدات.</td>
+                <td>❌ لا تُشارك إطلاقاً</td>
+            </tr>
+            <tr>
+                <td><code>POST_NOTIFICATIONS</code><br><code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>إرسال تنبيهات الأذان والتذكير المسبق بصلاة الليل والصلوات اليومية محلياً.</td>
+                <td>❌ لا تُشارك إطلاقاً</td>
+            </tr>
+            <tr>
+                <td><code>VIBRATE</code> / Haptic Feedback</td>
+                <td>إعطاء اهتزاز لمسي خفيف عند محاذاة القبلة بدقة وعند ضغط العدادات.</td>
+                <td>❌ لا تُشارك إطلاقاً</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>3. الإعلانات ومكتبات التتبع (No Ads & No Tracking)</h2>
+    <ul>
+        <li><strong>لا توجد إعلانات:</strong> التطبيق مجاني بالكامل وخالي 100% من أي شبكات إعلانية.</li>
+        <li><strong>لا يوجد تتبع:</strong> لا يحتوي التطبيق على أدوات تتبع حركة المستخدم أو مكتبات إحصائيات خارجية مثل (Google Analytics أو Firebase Analytics أو Crashlytics).</li>
+    </ul>
+
+    <h2>4. خصوصية الأطفال (Children's Privacy)</h2>
+    <p>تطبيق "نوافل" مناسب لجميع الفئات العمرية والعائلات. التطبيق لا يجمع ولا يطلب أية بيانات تعريفية من الأطفال أو الكبار.</p>
+
+    <h2>5. التحكم بالبيانات وحذفها (User Data Control & Deletion)</h2>
+    <p>بما أن جميع البيانات مخزنة محلياً على جهازك، يمكنك التحكم بها أو حذفها في أي وقت عن طريق:</p>
+    <ul>
+        <li>إعادة تصفير العدادات والسجلات من داخل شاشات التطبيق.</li>
+        <li>مسح بيانات التطبيق (Clear Data) من إعدادات أندرويد الخاصة بالتطبيقات.</li>
+        <li>إلغاء تثبيت التطبيق (Uninstall)، والذي يؤدي لحذف كافة البيانات المحلية فوراً من الجهاز.</li>
+    </ul>
+
+    <h2>6. التواصل والاستفسارات (Contact Us)</h2>
+    <p>إذا كان لديك أي استفسار بشأن سياسة الخصوصية أو طريقة عمل التطبيق، يمكنك التواصل معنا عبر البريد الإلكتروني:</p>
+    <p style="text-align: center; font-weight: bold; color: var(--primary-color);">support@nawafil.app</p>
+
+    <div class="footer">
+        <p>© 2026 تطبيق نوافل (Nawafil) | جميع الحقوق محفوظة</p>
+    </div>
+</div>
+
+</body>
+</html>
