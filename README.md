@@ -52,7 +52,7 @@ Google Play advertising verification:
 
 **Haider MH**
 
-- GitHub: [@haidermh](https://github.com/haidermh)
+
 - Website: [haidermh.github.io](https://haidermh.github.io)
 
 ---
