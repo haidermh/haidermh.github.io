@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سياسة الخصوصية - تطبيق إنجاز</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #2dd4bf;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 26px;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--text);
+      font-size: 1rem;
+    }
+    ul {
+      padding-right: 22px;
+      margin-top: 6px;
+    }
+    .highlight {
+      background: rgba(15, 118, 110, 0.08);
+      border-right: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    code {
+      direction: ltr;
+      display: inline-block;
+      background: rgba(148, 163, 184, 0.16);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>سياسة الخصوصية لتطبيق إنجاز</h1>
+    <div class="meta">
+      اسم التطبيق: <strong>إنجاز</strong> | اسم الحزمة: <code>com.wahaj.enjaz</code><br>
+      آخر تحديث: 30 ديسمبر 2026
+    </div>
+
+    <div class="highlight">
+      يعمل تطبيق <strong>إنجاز</strong> بشكل كامل <strong>دون إنترنت (100% محليًا)</strong>. نحن لا نجمع، ولا نخزّن على خوادم خارجية، ولا نبيع، ولا نشارك أي بيانات شخصية أو حساسة تخص المستخدمين.
+    </div>
+
+    <h2>1. جمع البيانات واستخدامها</h2>
+    <p>
+      لا يتطلب تطبيق <strong>إنجاز</strong> إنشاء حساب ولا يتصل بأي خوادم خارجية. جميع البيانات التي تدخلها داخل التطبيق — بما في ذلك:
+    </p>
+    <ul>
+      <li>المهام اليومية والأهداف وسجلات الإنجاز.</li>
+      <li>المصاريف والميزانية وسجل الديون.</li>
+      <li>إعدادات مواقيت الصلاة والأذكار والتسبيح وقراءة القرآن الكريم.</li>
+      <li>رمز القفل المحلي (PIN) وإعدادات التطبيق.</li>
+    </ul>
+    <p>
+      تُحفظ محليًا فقط على جهازك باستخدام قاعدة بيانات داخلية، ولا تُرسل إلينا أو إلى أي طرف ثالث.
+    </p>
+
+    <h2>2. مشاركة البيانات مع أطراف ثالثة</h2>
+    <p>
+      لا يشارك التطبيق أي بيانات مع جهات خارجية، ولا يحتوي على إعلانات، ولا يستخدم أدوات تتبّع أو تحليلات خارجية (مثل Google Analytics أو Firebase).
+      عند استخدامك لزر المشاركة داخل التطبيق، تتم المشاركة مباشرة عبر تطبيقات المشاركة التي تختارها أنت على جهازك.
+    </p>
+
+    <h2>3. أذونات الجهاز المستخدمة</h2>
+    <p>يستخدم التطبيق أذونات النظام التالية فقط لتشغيل وظائفه الأساسية محليًا:</p>
+    <ul>
+      <li><strong>الإشعارات (<code>POST_NOTIFICATIONS</code>):</strong> لإرسال تنبيهات المهام ومواقيت الصلاة والأذان.</li>
+      <li><strong>المنبّهات الدقيقة (<code>SCHEDULE_EXACT_ALARM</code> / <code>USE_EXACT_ALARM</code>):</strong> لتشغيل تذكيرات المهام والأذان في وقتها المحدد بدقة.</li>
+      <li><strong>عرض التنبيه على كامل الشاشة (<code>USE_FULL_SCREEN_INTENT</code>):</strong> لإظهار تنبيه الأذان أو المنبّه عندما تكون شاشة الجهاز مقفلة.</li>
+      <li><strong>إعادة الجدولة بعد إعادة التشغيل (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> لإعادة تفعيل التذكيرات والمنبّهات تلقائيًا بعد إعادة تشغيل الجهاز.</li>
+      <li><strong>الاهتزاز (<code>VIBRATE</code>) وإيقاظ الجهاز (<code>WAKE_LOCK</code>):</strong> لضمان عمل التنبيهات والاهتزاز عند التذكير أو التسبيح.</li>
+    </ul>
+
+    <h2>4. أمان البيانات والاحتفاظ بها وحذفها</h2>
+    <p>
+      لأن جميع البيانات محفوظة محليًا على جهازك، يمكنك التحكم فيها بالكامل:
+    </p>
+    <ul>
+      <li>حماية الوصول داخل التطبيق باستخدام رمز قفل محلي (PIN) عند تفعيله.</li>
+      <li>حذف أي سجل من داخل التطبيق مباشرة في أي وقت.</li>
+      <li>حذف جميع بيانات التطبيق نهائيًا عبر مسح بيانات التطبيق من إعدادات الجهاز أو إلغاء تثبيته.</li>
+    </ul>
+
+    <h2>5. خصوصية الأطفال</h2>
+    <p>
+      لا يجمع تطبيق <strong>إنجاز</strong> أي بيانات شخصية من أي مستخدم، بما في ذلك الأطفال دون سن 13 عامًا.
+    </p>
+
+    <h2>6. التعديلات على سياسة الخصوصية</h2>
+    <p>
+      قد نقوم بتحديث سياسة الخصوصية من وقت لآخر إذا أضيفت ميزات جديدة إلى التطبيق. سيتم نشر أي تحديث في هذه الصفحة مع تحديث تاريخ "آخر تحديث" في الأعلى.
+    </p>
+
+    <h2>7. التواصل معنا</h2>
+    <p>
+      إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية هذه، يمكنك التواصل معنا عبر البريد الإلكتروني:<br>
+      <strong dir="ltr">[YOUR_EMAIL@EXAMPLE.COM]</strong>
+    </p>
+
+    <div class="footer">
+      © 2026 تطبيق إنجاز — جميع الحقوق محفوظة.
+    </div>
+  </main>
+</body>
+</html>
